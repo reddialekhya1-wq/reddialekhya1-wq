@@ -29,5 +29,7 @@ A responsive, mobile-first wellness website translated from Figma wireframes int
 🌐 Connect with Me
 
 • LinkedIn: linkedin.com/in/alekhya-reddi-b9135a384
+
 • GitHub: github.com/reddialekhya1-wq
+
 • Email: reddialekhya1@gmail.com
