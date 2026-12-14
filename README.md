@@ -1,48 +1,33 @@
-# Hi, I'm Alekhya Reddi 👋
+Hi, I'm Alekhya Reddi 👋
 
-## 🎨 UI/UX Designer | 💻 Front-End Developer | 📊 BCA Data Science Student
 
-I enjoy designing clean, modern, and user-friendly digital experiences. My work combines thoughtful UI/UX design with responsive front-end development using HTML, CSS, and JavaScript.
+📊 BCA Data Science Student | 🐍 Python & SQL Analytics | 🎨 UI/UX & Front-End
 
----
+I am a Bachelor of Computer Applications (Data Science) student passionate about turning raw datasets into clear, actionable insights using Python, SQL, and Tableau, alongside building clean, user-friendly web experiences.
 
-## 🚀 Featured Project
+🚀 Featured Projects
 
-### 🌿 Yinveda – Ancient Healing. Modern Wellness.
 
-A luxury wellness website inspired by Traditional Chinese Medicine and Indian healing practices.
+🎬 Netflix Content Trends & Exploratory Data Analysis
 
-### 🔗 Live Demo
-https://yinveda--fourfold-studio.replit.app
+An end-to-end data cleaning and visualization project exploring over 8,800 Netflix titles to uncover content growth patterns, genre distributions, and global catalog shifts.
+• Tech Stack: Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+• Repository: View Code & Notebook
 
-### 🎨 Figma Design
-https://www.figma.com/design/wpOOPEbB3D1s15bRiKQT9n/YINVEDA--Luxury-Wellness-UI-Kit
+🌿 Yinveda – Wellness Web Application
 
-### 💼 Behance
-https://www.behance.net/gallery/252310729/YINVEDA-Luxury-Wellness-Meditation-Mobile-UI-Kit
+A responsive, mobile-first wellness website translated from Figma wireframes into clean front-end code.
+• Tech Stack: HTML5, CSS3, JavaScript, Figma, Git & GitHub
+• Live Demo: Yinveda Web App
 
----
+🛠 Technical Skills
 
-## 🛠 Skills
+• Data Science & Analytics: Python, SQL, Pandas, NumPy, Matplotlib, Seaborn, Tableau, MS Excel, Jupyter Notebook
+• Programming & Web: Java, C, HTML5, CSS3, JavaScript
+• Design & Tools: Figma, UI/UX Design, Git, GitHub, VS Code
 
-- UI/UX Design
-- Figma
-- HTML5
-- CSS3
-- JavaScript
-- Python
-- Java
-- SQL
-- Git & GitHub
+🌐 Connect with Me
 
----
-
-## 🌐 Connect with Me
-
-LinkedIn:
-https://www.linkedin.com/in/alekhya-reddi-b9135a384
-
-GitHub:
-https://github.com/reddialekhya1-wq
-
----
+• LinkedIn: linkedin.com/in/alekhya-reddi-b9135a384
+• GitHub: github.com/reddialekhya1-wq
+• Email: reddialekhya1@gmail.com
