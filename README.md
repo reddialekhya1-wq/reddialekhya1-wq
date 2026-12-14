@@ -46,5 +46,3 @@ GitHub:
 https://github.com/reddialekhya1-wq
 
 ---
-
-⭐ Currently building modern websites and UI/UX projects through **Fourfold Studio**.
